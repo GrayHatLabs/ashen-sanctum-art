@@ -803,6 +803,12 @@
           "row": 24,
           "frames": 6,
           "fps": 14
+        },
+        {
+          "name": "lunge",
+          "row": 32,
+          "frames": 6,
+          "fps": 16
         }
       ]
     },

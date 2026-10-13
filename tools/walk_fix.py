@@ -49,12 +49,21 @@ ONE_DIR = {
     ("valkyrie", "south-east"): "walking diagonally forward with clear long strides, holding one spear low in her right hand "
                                 "pointing down and forward, a single spearhead at the front end only, the spear does not "
                                 "cross behind her body",
+    # The user, 2026-10-13: the sky pirate's legs don't move walking sideways (her long coat hides the stride).
+    ("inventor", "east"): "walking sideways with clear long strides, legs visibly stepping one in front of the other, her long "
+                          "coat open and swinging behind her legs, boots clearly moving, holding the flintlock pistol low at her side",
+    ("inventor", "north-east"): "walking diagonally away with clear long strides, legs visibly stepping one after the other, "
+                                "her long coat open and swinging behind her legs, boots clearly moving, pistol held low",
+    ("inventor", "lunge-north-east"): "a fencer's lunge away from the viewer: stepping forward and thrusting a long slender silver "
+                                      "rapier straight out ahead of her, the thin blade clearly visible pointing forward, then drawing back",
+    ("inventor", "lunge-south"): "a fencer's lunge toward the viewer: stepping forward on one foot and thrusting a long slender silver "
+                                 "rapier straight out toward the viewer, the thin blade clearly visible, arm extended, then drawing back",
 }
 
 
 def one_dir(hero, direction):
     import gen
-    act2_art.safe(gen.animate, hero, ONE_DIR[(hero, direction)], 6, direction)
+    act2_art.safe(gen.animate, hero, ONE_DIR[(hero, direction)], 6, direction.split("-", 1)[1] if direction.startswith("lunge-") else direction)
     print("one-direction retake done", hero, direction, flush=True)
 
 

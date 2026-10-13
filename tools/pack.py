@@ -69,7 +69,10 @@ CHARS = {
     # The Sky Pirate (the Inventor redesigned, tools/pirate_art.py; the old art is in generated/_old/inventor_v1).
     "inventor": [("idle", None, 1), ("walk", "walking confidently forward, tattered coat swaying", 10),
                  ("cast", "aiming the brass flintlock pistol forward and firing", 16),
-                 ("throw", "throwing a small brass bomb forward with the mechanical arm", 14)],
+                 ("throw", "throwing a small brass bomb forward with the mechanical arm", 14),
+                 # Her rapier (the user, 2026-10-13; tools/walk_fix.py retakes up-right and down).
+                 ("lunge", "a fencer's lunge: stepping forward on her front foot and thrusting a slender rapier straight out in front "
+                           "of her, arm fully extended, the blade pointing forward, then drawing back, the pistol held low in her other hand", 16)],
     "steam_suit": [("idle", None, 1), ("walk", "heavy mech suit stomping forward, steam venting from its back", 8),
                    ("cast", "heavy mech suit firing its arm cannon forward with a blast of steam", 14)],
     "vampire": [("idle", None, 1), ("walk", "walking gracefully forward, cape flowing behind her", 10),
@@ -247,6 +250,15 @@ PICK = {
 }
 # A different animation for one direction (a one-direction retake; tools/walk_fix.py ONE_DIR).
 ALT = {
+    ("inventor", "lunge", "north-east"): "a fencer's lunge away from the viewer: stepping forward and thrusting a long slender silver "
+                                         "rapier straight out ahead of her, the thin blade clearly visible pointing forward, then drawing back",
+    ("inventor", "lunge", "south"): "a fencer's lunge toward the viewer: stepping forward on one foot and thrusting a long slender silver "
+                                    "rapier straight out toward the viewer, the thin blade clearly visible, arm extended, then drawing back",
+    # The sky pirate's long coat hid her stride walking sideways (the user, 2026-10-13): retakes with clear steps.
+    ("inventor", "walk", "east"): "walking sideways with clear long strides, legs visibly stepping one in front of the other, her long "
+                                  "coat open and swinging behind her legs, boots clearly moving, holding the flintlock pistol low at her side",
+    ("inventor", "walk", "north-east"): "walking diagonally away with clear long strides, legs visibly stepping one after the other, "
+                                        "her long coat open and swinging behind her legs, boots clearly moving, pistol held low",
     # The Inquisitor's whip take 2 lost her halo sideways and turned back to face us walking away: the old swing there.
     ("inquisitor_hero", "attack", "east"): "swinging the golden censer on its long chain forward like a flail",
     ("inquisitor_hero", "attack", "north"): "swinging the golden censer on its long chain forward like a flail",

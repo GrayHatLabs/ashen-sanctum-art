@@ -4019,6 +4019,66 @@
       "file": "title_bg.png"
     },
     {
+      "name": "paint_act1",
+      "file": "paint_act1.png"
+    },
+    {
+      "name": "paint_act2",
+      "file": "paint_act2.png"
+    },
+    {
+      "name": "paint_act3",
+      "file": "paint_act3.png"
+    },
+    {
+      "name": "paint_act4",
+      "file": "paint_act4.png"
+    },
+    {
+      "name": "paint_act5",
+      "file": "paint_act5.png"
+    },
+    {
+      "name": "paint_act6",
+      "file": "paint_act6.png"
+    },
+    {
+      "name": "paint_act7",
+      "file": "paint_act7.png"
+    },
+    {
+      "name": "paint_end1",
+      "file": "paint_end1.png"
+    },
+    {
+      "name": "paint_end2",
+      "file": "paint_end2.png"
+    },
+    {
+      "name": "paint_end3",
+      "file": "paint_end3.png"
+    },
+    {
+      "name": "paint_end4",
+      "file": "paint_end4.png"
+    },
+    {
+      "name": "paint_end5",
+      "file": "paint_end5.png"
+    },
+    {
+      "name": "paint_end6",
+      "file": "paint_end6.png"
+    },
+    {
+      "name": "paint_end7",
+      "file": "paint_end7.png"
+    },
+    {
+      "name": "paint_heroes",
+      "file": "paint_heroes.png"
+    },
+    {
       "name": "title_bg_tall",
       "file": "title_bg_tall.png"
     },

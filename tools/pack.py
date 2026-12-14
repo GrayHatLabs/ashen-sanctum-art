@@ -796,6 +796,13 @@ def pack_items():
     if p.exists():
         load(p).save(OUT / "title_bg.png")
         items.append({"name": "title_bg", "file": "title_bg.png"})
+    # Painted act cards, endings and the hero-select backdrop (tools/paintings.py, PixelLab Pro, 688x384), full size.
+    import paintings
+    for n, _ in paintings.PAINTINGS:
+        p = GEN / "paintings" / f"{n}.png"
+        if p.exists():
+            load(p).convert("RGBA").save(OUT / f"paint_{n}.png")
+            items.append({"name": f"paint_{n}", "file": f"paint_{n}.png"})
     # The OpenAI title art (tools/oai_title.py -> title_pack.py, 2026-10-07): a handheld cut and the logo.
     for n in ["title_bg_tall", "title_logo"]:
         p = GEN / "title" / f"{n}.png"

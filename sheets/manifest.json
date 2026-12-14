@@ -2877,6 +2877,68 @@
       ]
     },
     {
+      "name": "warden_hero",
+      "file": "warden_hero.png",
+      "cell": [
+        86,
+        74
+      ],
+      "anchor": [
+        34,
+        56
+      ],
+      "anims": [
+        {
+          "name": "idle",
+          "row": 0,
+          "frames": 1,
+          "fps": 1
+        },
+        {
+          "name": "walk",
+          "row": 8,
+          "frames": 6,
+          "fps": 9
+        },
+        {
+          "name": "attack",
+          "row": 16,
+          "frames": 6,
+          "fps": 14
+        },
+        {
+          "name": "sky",
+          "row": 24,
+          "frames": 6,
+          "fps": 12
+        },
+        {
+          "name": "cast",
+          "row": 32,
+          "frames": 6,
+          "fps": 12
+        },
+        {
+          "name": "trap",
+          "row": 40,
+          "frames": 6,
+          "fps": 12
+        },
+        {
+          "name": "hit",
+          "row": 48,
+          "frames": 6,
+          "fps": 14
+        },
+        {
+          "name": "death",
+          "row": 56,
+          "frames": 6,
+          "fps": 8
+        }
+      ]
+    },
+    {
       "name": "druid",
       "file": "druid.png",
       "cell": [
@@ -3949,6 +4011,10 @@
       "file": "portrait_inquisitor.png"
     },
     {
+      "name": "portrait_warden",
+      "file": "portrait_warden.png"
+    },
+    {
       "name": "title_bg",
       "file": "title_bg.png"
     },
@@ -4595,6 +4661,22 @@
     {
       "name": "shrine_chaos",
       "file": "prop_shrine_chaos.png"
+    },
+    {
+      "name": "warden_hawk",
+      "file": "prop_warden_hawk.png"
+    },
+    {
+      "name": "warden_hawk2",
+      "file": "prop_warden_hawk2.png"
+    },
+    {
+      "name": "warden_trap",
+      "file": "prop_warden_trap.png"
+    },
+    {
+      "name": "warden_cloud",
+      "file": "prop_warden_cloud.png"
     }
   ]
 }

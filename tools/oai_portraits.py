@@ -23,6 +23,8 @@ from pathlib import Path
 from PIL import Image
 
 GEN = Path(__file__).resolve().parent.parent / "generated"
+# gpt-image-1 was retired by 2026-12; override with OAI_IMAGE_MODEL.
+MODEL = os.environ.get("OAI_IMAGE_MODEL", "gpt-image-2.6-sunburst")
 OUT = GEN / "oai"
 RAW = OUT / "raw"
 # 1.5x the old 140x200: more detail on the big carousel card, same shape.
@@ -83,6 +85,12 @@ HEROES = {
     "druid": "A gothic plague druid woman with a crown of black thorn branches like antlers, very long tangled chestnut hair with ivy, "
              "pale freckled skin, yellow-green eyes, a black raven-feather mantle, a dark bark-and-leather corset, a long torn green "
              "and brown skirt turning into roots at the hem, holding a twisted thorn staff topped with a glowing green orb.",
+    "warden": "A lean gothic storm-warden ranger woman, an archer: a deep storm-grey hood and a long weathered moss-green cloak "
+              "with a ragged hem, sharp windburned face, grey eyes, a long dark braid falling from the hood, a dark leather jerkin over "
+              "chainmail, copper buckles and copper wire bracers, a quiver of black-fletched arrows on her back, dark leggings and "
+              "tall worn leather boots. She holds a tall black yew longbow wrapped in copper wire, an arrow nocked and pointed at "
+              "the ground, small violet-white lightning sparks crackling along the bowstring. Palette: storm grey, moss green, dark "
+              "leather brown, copper, and violet-white lightning. No ice, no blue glow.",
     "inquisitor": "A tall, slender gothic inquisitor woman in a long flowing black hooded robe; a pale, severe face framed by the hood "
                   "and ash-blonde hair; behind her head a golden halo of long sharp spikes with a golden band arching through them; "
                   "golden chains wrapped across her body and around her waist; a black leather corset under the robe; in one hand a "
@@ -106,7 +114,7 @@ def api_key():
 
 def generate(prompt):
     body = json.dumps({
-        "model": "gpt-image-1",
+        "model": MODEL,
         "prompt": prompt,
         "size": "1024x1536",
         "quality": "high",
@@ -140,7 +148,7 @@ def edit(image_path, prompt):
     def field(name, value):
         parts.append(f'--{boundary}{crlf}Content-Disposition: form-data; name="{name}"{crlf}{crlf}{value}{crlf}'.encode())
 
-    field("model", "gpt-image-1")
+    field("model", MODEL)
     field("prompt", prompt)
     field("size", "1024x1536")
     field("quality", "high")

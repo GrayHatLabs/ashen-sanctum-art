@@ -197,6 +197,15 @@ CHARS = {
                                    "on its taut chain, body leaning into the strike, nothing behind her", 14),
                         ("cast", "pointing one hand forward to burn a glowing sigil, censer hanging", 12),
                         ("spin", "spinning in place swinging the censer on its chain around her body, gown flaring", 14)],
+    # ---- the Storm Warden (tools/warden_art.py; her teal cloak recoloured moss green by tools/warden_tint.py) ----
+    "warden_hero": [("idle", None, 1),
+                    ("walk", "walking forward with clear long strides, legs stepping one after the other, the longbow held low in her left hand exactly as in her standing pose, cloak swaying", 9),
+                    ("attack", "raising the longbow, drawing the bowstring back to her cheek and loosing an arrow straight ahead", 14),
+                    ("sky", "aiming the longbow high up into the sky and loosing an arrow upward", 12),
+                    ("cast", "raising her free right hand to the sky to call down lightning, the longbow held low in her left hand exactly as in her standing pose", 12),
+                    ("trap", "crouching down and pressing a small trap onto the ground with her right hand, the longbow held low in her left hand exactly as in her standing pose", 12),
+                    ("hit", "flinching backward from a hit, staggering one step, the longbow held low in her left hand exactly as in her standing pose", 14),
+                    ("death", "falling down dead, collapsing to her knees and then onto the ground, the bow dropping", 8)],
     "druid": [("idle", None, 1), ("walk", "walking forward with clear steps, her legs visibly stepping one after the other under the torn skirt, holding the tall twisted thorn staff upright in one hand, the whole staff always visible from the ground to the glowing green orb at the top", 9),
               ("cast", "raising the thorn staff and casting glowing green plague magic", 12),
               ("summon", "kneeling and pressing one hand to the ground to summon creatures", 10)],
@@ -398,7 +407,9 @@ PROPS = ["tree_oak", "tree_pine", "tree_dead", "rock1", "bush1", "house1", "hous
          "shrine_frost", "ent_longship", "shrine_mist", "ent_cellar", "ent_manor", "bell_shrine", "tomb_shade",
          "shrine_gear", "ent_scrapheap", "shrine_coral", "ent_grotto", "kraken_arm",
          "shrine_sky", "ent_observatory", "star_metal",
-         "ent_cathedral", "ent_warren", "ent_mirrors", "ent_eye", "stillpoint", "ent_vault", "shrine_chaos"]
+         "ent_cathedral", "ent_warren", "ent_mirrors", "ent_eye", "stillpoint", "ent_vault", "shrine_chaos",
+         # The Storm Warden's effects (tools/warden_art.py extras)
+         "warden_hawk", "warden_hawk2", "warden_trap", "warden_cloud"]
 ITEM_SIZE = 14
 # Equipment icons (tools/items_art.py): longest side ICON_SIZE px in the inventory.
 ICON_SIZE = 24
@@ -468,6 +479,11 @@ def char_frames(name):
         # The user: absolutely no red on the Valkyrie. The south walk retake tipped her spear's butt in red; turn red
         # pixels near the top of the figure (above her face) to the shaft's dark wood.
         out = {k: {dd: [no_red_top(f) for f in fs] for dd, fs in v.items()} for k, v in out.items()}
+    if name == "warden_hero":
+        # PixelLab gave her a teal cloak; her portrait (the user's pick, B) is moss green.
+        from warden_tint import moss
+        out = {k: {dd: [moss(f) for f in fs] for dd, fs in v.items()} for k, v in out.items()}
+        rot = {k: moss(v) for k, v in rot.items()}
     if name == "inquisitor_hero":
         # The user's iron halo (spikes with an arching band) and more iron, on every frame.
         from inquisitor_halo import fix_frame
@@ -736,7 +752,8 @@ def pack_items():
     for n, src in [("portrait_vampire", "oai/final/vampire.png"), ("portrait_sorceress", "oai/final/sorceress.png"),
                    ("portrait_inventor", "oai/final/inventor.png"), ("portrait_valkyrie", "oai/final/valkyrie.png"),
                    ("portrait_berserker", "oai/final/berserker.png"), ("portrait_reaper", "oai/final/reaper.png"),
-                   ("portrait_druid", "oai/final/druid.png"), ("portrait_inquisitor", "oai/final/inquisitor.png")]:
+                   ("portrait_druid", "oai/final/druid.png"), ("portrait_inquisitor", "oai/final/inquisitor.png"),
+                   ("portrait_warden", "oai/final/warden.png")]:
         p = GEN / src
         if not p.exists():
             continue
@@ -763,7 +780,7 @@ def pack_items():
         bg_src = {"portrait_vampire": "portrait_bg/vampire.png", "portrait_sorceress": "portrait_bg/sorceress.png", "portrait_inventor": "portrait_bg/pirate.png",
                   "portrait_valkyrie": "portrait_bg/valkyrie.png", "portrait_berserker": "portrait_bg/berserker.png",
                   "portrait_reaper": "portrait_bg/reaper.png", "portrait_druid": "portrait_bg/druid.png",
-                  "portrait_inquisitor": "portrait_bg/inquisitor.png"}.get(n)
+                  "portrait_inquisitor": "portrait_bg/inquisitor.png", "portrait_warden": "portrait_bg/warden.png"}.get(n)
         if bg_src and (GEN / bg_src).exists() and flat:
             bg = load(GEN / bg_src).resize(im.size)
             dark = Image.new("RGBA", im.size, (8, 6, 10, 70))

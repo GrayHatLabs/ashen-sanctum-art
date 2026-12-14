@@ -798,3 +798,65 @@
 2026-10-13 12:25:27 inventor request a fencer's lunge: stepping forward on her front foot and thrusting a slender rapier straight out in front of her, arm fully extended, the blade pointing forward, then drawing back, the pistol held low in her other hand ['south', 'south-east', 'east', 'north-east', 'north'] null
 2026-10-13 12:31:49 inventor animate a fencer's lunge away from the viewer: stepping forward and thrusting a long slender silver rapier straight out ahead of her, the thin blade clearly visible pointing forward, then drawing back job=80359d86-bb99-42f5-be2c-5a174e3ce877 status=completed {"type": "generations", "generations": 1.0}
 2026-10-13 12:34:44 inventor animate a fencer's lunge toward the viewer: stepping forward on one foot and thrusting a long slender silver rapier straight out toward the viewer, the thin blade clearly visible, arm extended, then drawing back job=e3cce757-d962-43b6-bfde-dc14af7aa1e0 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:19:31 warden_hero character job=2fcd4934-8eb9-48c8-921e-d68208edbfe6 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:21:59 warden_hero request walking forward with clear long strides, legs stepping one after the other, the longbow held low in her left hand exactly as in her standing pose, cloak swaying ['south', 'south-east'] null
+2026-12-13 22:22:42 warden_hero animate job=5fad23eb-e58d-453a-86c7-46fd4a33853f status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:22:43 warden_hero animate job=6c48c4a4-4a44-497f-89e2-522c52f2b51b status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:22:50 warden_hero request walking forward with clear long strides, legs stepping one after the other, the longbow held low in her left hand exactly as in her standing pose, cloak swaying ['east', 'north-east'] null
+2026-12-13 22:23:27 warden_hero animate job=fd2ac2f6-0630-44ff-8417-bc14e417dcbf status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:23:34 warden_hero animate job=78b0cf9f-bd50-4115-b2e3-1d140db790c6 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:23:40 warden_hero request walking forward with clear long strides, legs stepping one after the other, the longbow held low in her left hand exactly as in her standing pose, cloak swaying ['north'] null
+2026-12-13 22:24:42 warden_hero animate job=5ee22bc7-deed-4e44-be15-2c5f5091d55a status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:25:09 warden_hero request raising the longbow, drawing the bowstring back to her cheek and loosing an arrow straight ahead ['south', 'south-east'] null
+2026-12-13 22:25:46 warden_hero animate job=64ae4a05-b71a-4811-9df4-d60fc3ae4c98 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:25:47 warden_hero animate job=42c5eafd-f3fb-4ca6-b2ba-0c21aacb8816 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:25:54 warden_hero request raising the longbow, drawing the bowstring back to her cheek and loosing an arrow straight ahead ['east', 'north-east'] null
+2026-12-13 22:26:25 warden_hero animate job=d4cab2cd-680e-4f73-8350-966d9048aa8a status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:26:26 warden_hero animate job=8bb1f796-ec7c-4cce-93fa-b41d43618fda status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:26:32 warden_hero request raising the longbow, drawing the bowstring back to her cheek and loosing an arrow straight ahead ['north'] null
+2026-12-13 22:27:15 warden_hero animate job=a18a5804-945e-4ba1-9766-22caf935b8db status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:27:45 warden_hero request aiming the longbow high up into the sky and loosing an arrow upward ['south', 'south-east'] null
+2026-12-13 22:28:28 warden_hero animate job=aa98361a-e7d7-49d7-83f8-99d0505b0f68 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:28:29 warden_hero animate job=70e1c39f-3452-42c4-a77b-811b5d03da7d status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:28:36 warden_hero request aiming the longbow high up into the sky and loosing an arrow upward ['east', 'north-east'] null
+2026-12-13 22:29:00 warden_hero animate job=2363f428-8872-46da-94c4-3021e62f3ae6 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:29:01 warden_hero animate job=b55a3177-baf7-4aef-82e9-ae1d81eacad5 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:29:08 warden_hero request aiming the longbow high up into the sky and loosing an arrow upward ['north'] null
+2026-12-13 22:29:33 warden_hero animate job=fa844694-6be1-4853-91ca-f95364649110 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:30:04 warden_hero request raising her free right hand to the sky to call down lightning, the longbow held low in her left hand exactly as in her standing pose ['south', 'south-east'] null
+2026-12-13 22:30:46 warden_hero animate job=694cd06c-bac7-4a14-809e-c27f2a64dc7c status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:30:48 warden_hero animate job=0de096b8-ba7a-4f24-9c7a-248bc0f4b5ca status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:30:55 warden_hero request raising her free right hand to the sky to call down lightning, the longbow held low in her left hand exactly as in her standing pose ['east', 'north-east'] null
+2026-12-13 22:31:21 warden_hero animate job=0fc26bf8-e53a-4b68-bb97-f31feeaaad81 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:31:22 warden_hero animate job=a33dca5f-747d-476f-b6d1-68da03b14261 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:31:28 warden_hero request raising her free right hand to the sky to call down lightning, the longbow held low in her left hand exactly as in her standing pose ['north'] null
+2026-12-13 22:31:55 warden_hero animate job=9bbc523f-7002-4077-9244-9d976eb941f5 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:32:32 warden_hero request crouching down and pressing a small trap onto the ground with her right hand, the longbow held low in her left hand exactly as in her standing pose ['south', 'south-east'] null
+2026-12-13 22:33:16 warden_hero animate job=2d1e9845-5cfb-4311-b5f2-69e1f4216d72 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:33:17 warden_hero animate job=3c49910d-0db5-42b7-913b-1e0c192a68c2 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:33:24 warden_hero request crouching down and pressing a small trap onto the ground with her right hand, the longbow held low in her left hand exactly as in her standing pose ['east', 'north-east'] null
+2026-12-13 22:33:54 warden_hero animate job=4d501065-dce5-44f5-b969-4759abbe3d4c status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:33:55 warden_hero animate job=0a98e07b-cc1f-46ea-844a-40c45dca2c2f status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:34:02 warden_hero request crouching down and pressing a small trap onto the ground with her right hand, the longbow held low in her left hand exactly as in her standing pose ['north'] null
+2026-12-13 22:35:02 warden_hero animate job=877291ed-9c61-453d-b0a9-94e6f30c0d05 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:35:40 warden_hero request flinching backward from a hit, staggering one step, the longbow held low in her left hand exactly as in her standing pose ['south', 'south-east'] null
+2026-12-13 22:37:10 warden_hero animate job=083e997d-48eb-48fc-8f35-b280c905db92 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:37:13 warden_hero animate job=b9754be9-699b-4281-817f-17ac1d8b7db3 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:37:19 warden_hero request flinching backward from a hit, staggering one step, the longbow held low in her left hand exactly as in her standing pose ['east', 'north-east'] null
+2026-12-13 22:37:44 warden_hero animate job=342c87a6-2100-497f-bba5-aff8529f02df status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:37:51 warden_hero animate job=6fbf5c20-185d-4eb2-b275-4701c5a5f4d0 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:37:58 warden_hero request flinching backward from a hit, staggering one step, the longbow held low in her left hand exactly as in her standing pose ['north'] null
+2026-12-13 22:38:42 warden_hero animate job=30b30f6e-ae82-433a-883c-efe3f026ef72 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:39:23 warden_hero request falling down dead, collapsing to her knees and then onto the ground, the bow dropping ['south', 'south-east'] null
+2026-12-13 22:40:12 warden_hero animate job=719cd282-736f-4cd9-ba17-434b50bbf255 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:40:13 warden_hero animate job=2694c0af-7885-4312-94a4-1a7357716f05 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:40:20 warden_hero request falling down dead, collapsing to her knees and then onto the ground, the bow dropping ['east', 'north-east'] null
+2026-12-13 22:40:51 warden_hero animate job=84f63acb-b2da-4b57-9dbe-4f173374bd20 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:40:52 warden_hero animate job=2fe6512d-e2c6-432c-867e-01a55d30e9b6 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:41:01 warden_hero request falling down dead, collapsing to her knees and then onto the ground, the bow dropping ['north'] null
+2026-12-13 22:41:26 warden_hero animate job=8bbce4ee-04ea-4637-a3ae-5a2c01735408 status=completed {"type": "generations", "generations": 1.0}
+2026-12-13 22:42:39 warden_hawk prop {"type": "generations", "generations": 1.0}
+2026-12-13 22:42:56 warden_hawk2 prop {"type": "generations", "generations": 1.0}
+2026-12-13 22:43:31 warden_trap prop {"type": "generations", "generations": 1.0}
+2026-12-13 22:44:00 warden_cloud prop {"type": "generations", "generations": 1.0}
+2026-12-13 22:44:27 portrait bg warden {"type": "generations", "generations": 1.0}

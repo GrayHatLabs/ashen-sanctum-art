@@ -1,0 +1,36 @@
+requested walking forward with clear long strides, ['south', 'south-east']
+requested walking forward with clear long strides, ['east', 'north-east']
+requested walking forward with clear long strides, ['north']
+fetched warden_hero
+done warden_hero walking forward with clear long strides, legs stepping one after the other, the longbow held low in her left hand exactly as in her standing pose, cloak swaying
+requested raising the longbow, drawing the bowstri ['south', 'south-east']
+requested raising the longbow, drawing the bowstri ['east', 'north-east']
+requested raising the longbow, drawing the bowstri ['north']
+fetched warden_hero
+done warden_hero raising the longbow, drawing the bowstring back to her cheek and loosing an arrow straight ahead
+requested aiming the longbow high up into the sky  ['south', 'south-east']
+requested aiming the longbow high up into the sky  ['east', 'north-east']
+requested aiming the longbow high up into the sky  ['north']
+fetched warden_hero
+done warden_hero aiming the longbow high up into the sky and loosing an arrow upward
+requested raising her free right hand to the sky t ['south', 'south-east']
+requested raising her free right hand to the sky t ['east', 'north-east']
+requested raising her free right hand to the sky t ['north']
+fetched warden_hero
+done warden_hero raising her free right hand to the sky to call down lightning, the longbow held low in her left hand exactly as in her standing pose
+requested crouching down and pressing a small trap ['south', 'south-east']
+requested crouching down and pressing a small trap ['east', 'north-east']
+requested crouching down and pressing a small trap ['north']
+fetched warden_hero
+done warden_hero crouching down and pressing a small trap onto the ground with her right hand, the longbow held low in her left hand exactly as in her standing pose
+requested flinching backward from a hit, staggerin ['south', 'south-east']
+requested flinching backward from a hit, staggerin ['east', 'north-east']
+requested flinching backward from a hit, staggerin ['north']
+fetched warden_hero
+done warden_hero flinching backward from a hit, staggering one step, the longbow held low in her left hand exactly as in her standing pose
+requested falling down dead, collapsing to her kne ['south', 'south-east']
+requested falling down dead, collapsing to her kne ['east', 'north-east']
+requested falling down dead, collapsing to her kne ['north']
+fetched warden_hero
+done warden_hero falling down dead, collapsing to her knees and then onto the ground, the bow dropping
+warden anims done
